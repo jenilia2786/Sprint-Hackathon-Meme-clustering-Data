@@ -1,0 +1,145 @@
+id,text,url,cluster,cluster_name,cluster_prob
+118,Posting an achievement and getting supportive comments from complete strangers,https://meme-cdn.example.com/internet_culture/0118.jpg,1,Semantic Cohort: Work & Life,0.7273045134266012
+20,When the project scope expands but the budget stays exactly the same,https://meme-cdn.example.com/workplace_sarcasm/0020.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+83,When you both reach for the last slice of pizza simultaneously and stare,https://meme-cdn.example.com/relationship_humor/0083.jpg,7,Interpersonal Social Dynamics,1.0
+98,Posting a vague story and watching who asks what is wrong publicly,https://meme-cdn.example.com/internet_culture/0098.jpg,0,Digital Parasocial Ecosystems,0.47958789684908154
+57,The secret to getting ahead is simply getting started right now today,https://meme-cdn.example.com/motivational/0057.jpg,1,Semantic Cohort: Work & Life,0.7803878138813629
+13,Another reorganization announcement with zero details provided,https://meme-cdn.example.com/workplace_sarcasm/0013.jpg,3,Semantic Cohort: New & Problem,0.9997914992408422
+133,Legacy code comments that say do not touch this or everything will explode,https://meme-cdn.example.com/tech_programming/0133.jpg,3,Semantic Cohort: New & Problem,0.8484869568420956
+66,Doubt kills more dreams than failure ever will so silence the inner critic,https://meme-cdn.example.com/motivational/0066.jpg,1,Semantic Cohort: Work & Life,0.8803359412201992
+67,Make today so amazing that yesterday becomes jealous of your progress,https://meme-cdn.example.com/motivational/0067.jpg,1,Semantic Cohort: Work & Life,0.9256869472799802
+19,Mandatory fun team building exercise on a beautiful Friday afternoon,https://meme-cdn.example.com/workplace_sarcasm/0019.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+52,Small daily improvements lead to stunning long term results over time,https://meme-cdn.example.com/motivational/0052.jpg,1,Semantic Cohort: Work & Life,0.7021323317007261
+79,That moment when you are still mad but they make you laugh accidentally,https://meme-cdn.example.com/relationship_humor/0079.jpg,7,Interpersonal Social Dynamics,1.0
+95,When they apologize first even though you were obviously both equally wrong,https://meme-cdn.example.com/relationship_humor/0095.jpg,7,Interpersonal Social Dynamics,1.0
+134,The feature was supposed to take two days and it has been three weeks now,https://meme-cdn.example.com/tech_programming/0134.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+101,Doom scrolling at 3am pretending you will fall asleep after this one video,https://meme-cdn.example.com/internet_culture/0101.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+65,The only way to do great work is to genuinely love what you do daily,https://meme-cdn.example.com/motivational/0065.jpg,1,Semantic Cohort: Work & Life,0.891663682764941
+28,Submitting the assignment one second before the midnight deadline,https://meme-cdn.example.com/student_life/0028.jpg,5,Existential Academic Stress,1.0
+70,Discipline is choosing what you want most over what you want right now,https://meme-cdn.example.com/motivational/0070.jpg,1,Semantic Cohort: Work & Life,0.7354178012850471
+126,Writing documentation is like writing a love letter to your future stressed self,https://meme-cdn.example.com/tech_programming/0126.jpg,7,Interpersonal Social Dynamics,0.8371436556750799
+74,That argument where nobody remembers what started it three hours ago,https://meme-cdn.example.com/relationship_humor/0074.jpg,0,Digital Parasocial Ecosystems,0.4271384062400995
+12,When the team celebrates shipping a feature nobody asked for,https://meme-cdn.example.com/workplace_sarcasm/0012.jpg,4,Technical & Systemic Burnout,1.0
+120,The audacity of asking for free work in a linkedin message on a monday morning,https://meme-cdn.example.com/internet_culture/0120.jpg,8,Technical & Systemic Burnout,0.8934824230674396
+111,When someone screenshots your post out of context and chaos immediately follows,https://meme-cdn.example.com/internet_culture/0111.jpg,0,Digital Parasocial Ecosystems,0.4861749950814592
+114,When the discourse migrates platforms but the drama follows you everywhere,https://meme-cdn.example.com/internet_culture/0114.jpg,0,Digital Parasocial Ecosystems,0.6821022729023501
+56,Turn your wounds into wisdom and your setbacks into spectacular comebacks,https://meme-cdn.example.com/motivational/0056.jpg,1,Semantic Cohort: Work & Life,0.8072564486372216
+46,Realizing your major requires a class only offered every other spring,https://meme-cdn.example.com/student_life/0046.jpg,6,Existential Academic Stress,0.7546922302069029
+10,When the intern breaks production on their very first day,https://meme-cdn.example.com/workplace_sarcasm/0010.jpg,5,Existential Academic Stress,1.0
+5,Pretending to look busy whenever the manager walks past your desk,https://meme-cdn.example.com/workplace_sarcasm/0005.jpg,7,Interpersonal Social Dynamics,0.893303547445121
+27,That panic when the professor calls on you and you zoned out completely,https://meme-cdn.example.com/student_life/0027.jpg,7,Interpersonal Social Dynamics,0.7714898037473757
+125,That confidence before running the code versus the silence after the error,https://meme-cdn.example.com/tech_programming/0125.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+32,Skipping lecture to watch lecture recordings at triple speed the night before,https://meme-cdn.example.com/student_life/0032.jpg,6,Existential Academic Stress,0.8319342851022118
+99,When the comment section becomes more entertaining than the actual post,https://meme-cdn.example.com/internet_culture/0099.jpg,0,Digital Parasocial Ecosystems,0.7996897475705251
+37,When the professor extends the deadline after you already submitted early,https://meme-cdn.example.com/student_life/0037.jpg,5,Existential Academic Stress,1.0
+17,When your raise is a pizza party and a certificate of appreciation,https://meme-cdn.example.com/workplace_sarcasm/0017.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+11,Answering emails at midnight because hustle culture demands it,https://meme-cdn.example.com/workplace_sarcasm/0011.jpg,8,Technical & Systemic Burnout,1.0
+94,Arguing over restaurant choice for forty minutes then picking the usual place,https://meme-cdn.example.com/relationship_humor/0094.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+112,The subtweeting is aggressive and everyone knows exactly who it is about,https://meme-cdn.example.com/internet_culture/0112.jpg,0,Digital Parasocial Ecosystems,1.0
+43,Telling parents you are studying while watching netflix under the blanket,https://meme-cdn.example.com/student_life/0043.jpg,6,Existential Academic Stress,0.47606875171394214
+119,When your feed becomes a perfect echo chamber of your exact aesthetic choices,https://meme-cdn.example.com/internet_culture/0119.jpg,0,Digital Parasocial Ecosystems,0.6078942637281342
+128,Naming variables is the hardest problem in all of computer science honestly,https://meme-cdn.example.com/tech_programming/0128.jpg,3,Semantic Cohort: New & Problem,0.6870253048119725
+97,Nobody asked but here is my entire unsolicited opinion on this niche topic,https://meme-cdn.example.com/internet_culture/0097.jpg,0,Digital Parasocial Ecosystems,0.8329846286256538
+61,Your attitude determines your direction in life every single morning,https://meme-cdn.example.com/motivational/0061.jpg,1,Semantic Cohort: Work & Life,0.7420885291200127
+1,When your boss schedules a meeting that could have been an email,https://meme-cdn.example.com/workplace_sarcasm/0001.jpg,8,Technical & Systemic Burnout,1.0
+85,When they say they are five minutes away and you know that means thirty,https://meme-cdn.example.com/relationship_humor/0085.jpg,7,Interpersonal Social Dynamics,0.8533182380475899
+29,When the group project becomes a solo project because teammates vanish,https://meme-cdn.example.com/student_life/0029.jpg,4,Technical & Systemic Burnout,1.0
+41,The library printer runs out of paper thirty minutes before submission,https://meme-cdn.example.com/student_life/0041.jpg,2,Technical & Systemic Burnout,1.0
+87,Making plans then canceling to stay home together watching comfort television,https://meme-cdn.example.com/relationship_humor/0087.jpg,7,Interpersonal Social Dynamics,0.7424165248269513
+25,When you open the exam paper and forget everything you studied,https://meme-cdn.example.com/student_life/0025.jpg,6,Existential Academic Stress,1.0
+26,Pulling an all-nighter and surviving on instant ramen and energy drinks,https://meme-cdn.example.com/student_life/0026.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+24,Colleague who takes credit for your idea in the all-hands meeting,https://meme-cdn.example.com/workplace_sarcasm/0024.jpg,9,Technical & Systemic Burnout,1.0
+116,Screen recording someone's story to send to the group chat for commentary,https://meme-cdn.example.com/internet_culture/0116.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+68,You are one decision away from a completely different and better life,https://meme-cdn.example.com/motivational/0068.jpg,1,Semantic Cohort: Work & Life,0.7556875053311669
+45,Group chat silent for weeks then explodes the night before the deadline,https://meme-cdn.example.com/student_life/0045.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+16,The zoom call where everyone is on mute including the speaker,https://meme-cdn.example.com/workplace_sarcasm/0016.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+96,Morning breath and bedhead but somehow still the most beautiful person ever,https://meme-cdn.example.com/relationship_humor/0096.jpg,1,Semantic Cohort: Work & Life,0.6659860133149976
+40,Borrowing notes from someone who also missed the lecture in question,https://meme-cdn.example.com/student_life/0040.jpg,6,Existential Academic Stress,1.0
+23,When leadership vision deck has no actual numbers or timeline,https://meme-cdn.example.com/workplace_sarcasm/0023.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+69,Stop wishing start doing because action is the foundation of all success,https://meme-cdn.example.com/motivational/0069.jpg,1,Semantic Cohort: Work & Life,0.9256869472799802
+81,When date night becomes watching the same show you always watch together,https://meme-cdn.example.com/relationship_humor/0081.jpg,7,Interpersonal Social Dynamics,0.8459156643772505
+141,Rubber duck debugging reveals you explained the problem to yourself correctly,https://meme-cdn.example.com/tech_programming/0141.jpg,2,Technical & Systemic Burnout,1.0
+48,When graduation seems close until you count the remaining credit hours,https://meme-cdn.example.com/student_life/0048.jpg,5,Existential Academic Stress,0.6744203370484749
+31,When the syllabus says required reading but the exam ignores it entirely,https://meme-cdn.example.com/student_life/0031.jpg,6,Existential Academic Stress,0.9544170863573439
+113,Hot take: maybe we do not all need to have an opinion on everything online,https://meme-cdn.example.com/internet_culture/0113.jpg,0,Digital Parasocial Ecosystems,1.0
+77,Couples who argue about the thermostat setting every single winter season,https://meme-cdn.example.com/relationship_humor/0077.jpg,7,Interpersonal Social Dynamics,0.8459156643772505
+138,When the merge conflict involves the package lock file and existential dread,https://meme-cdn.example.com/tech_programming/0138.jpg,3,Semantic Cohort: New & Problem,1.0
+34,When financial aid refund arrives and rent takes it immediately,https://meme-cdn.example.com/student_life/0034.jpg,5,Existential Academic Stress,0.9669733083713626
+82,Forgetting the anniversary and trying to recover with zero preparation,https://meme-cdn.example.com/relationship_humor/0082.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+143,The technical debt is so old it qualifies for a pension plan at this point,https://meme-cdn.example.com/tech_programming/0143.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+63,One day or day one you decide which story you want your life to tell,https://meme-cdn.example.com/motivational/0063.jpg,1,Semantic Cohort: Work & Life,0.5570853549915085
+140,When the api rate limit hits during the demo you prepared for the investors,https://meme-cdn.example.com/tech_programming/0140.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+136,Git blame reveals the monster who wrote this was past you six months ago,https://meme-cdn.example.com/tech_programming/0136.jpg,0,Digital Parasocial Ecosystems,0.5548850945954966
+54,Chase your dreams with the intensity of a deadline you cannot miss,https://meme-cdn.example.com/motivational/0054.jpg,1,Semantic Cohort: Work & Life,0.5705712230503316
+6,The quarterly review that changes absolutely nothing about your salary,https://meme-cdn.example.com/workplace_sarcasm/0006.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+86,That look across the room that says let us leave this party immediately,https://meme-cdn.example.com/relationship_humor/0086.jpg,7,Interpersonal Social Dynamics,1.0
+110,Going viral for the wrong tweet while your best content gets zero engagement,https://meme-cdn.example.com/internet_culture/0110.jpg,0,Digital Parasocial Ecosystems,1.0
+50,Wake up hustle grind repeat until your goals become your reality today,https://meme-cdn.example.com/motivational/0050.jpg,1,Semantic Cohort: Work & Life,1.0
+36,Showing up to class and discovering a surprise quiz was announced online,https://meme-cdn.example.com/student_life/0036.jpg,6,Existential Academic Stress,1.0
+78,When your significant other remembers every tiny thing you ever said wrong,https://meme-cdn.example.com/relationship_humor/0078.jpg,7,Interpersonal Social Dynamics,1.0
+35,Writing the introduction and conclusion of an essay without the middle,https://meme-cdn.example.com/student_life/0035.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+132,When the code review comment is just a question mark with zero explanation,https://meme-cdn.example.com/tech_programming/0132.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+8,That face when you realize the deadline was yesterday not tomorrow,https://meme-cdn.example.com/workplace_sarcasm/0008.jpg,5,Existential Academic Stress,0.8371121431426651
+44,When the curve saves your grade but you still feel deeply lost in class,https://meme-cdn.example.com/student_life/0044.jpg,6,Existential Academic Stress,0.5917534301021574
+71,Invest in yourself because that is the best investment you will ever make,https://meme-cdn.example.com/motivational/0071.jpg,1,Semantic Cohort: Work & Life,1.0
+90,When you finish each other sentences but then argue about the ending word,https://meme-cdn.example.com/relationship_humor/0090.jpg,7,Interpersonal Social Dynamics,0.7775712575368149
+84,Relationship status: arguing about who loves who more since that first day,https://meme-cdn.example.com/relationship_humor/0084.jpg,7,Interpersonal Social Dynamics,0.8459156643772505
+124,Stack overflow saved my career more times than any computer science lecture,https://meme-cdn.example.com/tech_programming/0124.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+130,Production database versus staging database and they are never quite the same,https://meme-cdn.example.com/tech_programming/0130.jpg,1,Semantic Cohort: Work & Life,0.5788729742548239
+9,Corporate synergy buzzword bingo during a six-hour strategy retreat,https://meme-cdn.example.com/workplace_sarcasm/0009.jpg,9,Technical & Systemic Burnout,0.8484485788897536
+14,Passive aggressive slack message from the passive aggressive colleague,https://meme-cdn.example.com/workplace_sarcasm/0014.jpg,9,Technical & Systemic Burnout,1.0
+109,Parasocial relationship with a creator who does not know you exist at all,https://meme-cdn.example.com/internet_culture/0109.jpg,1,Semantic Cohort: Work & Life,0.5837138928157789
+115,That account that only posts at 2am about deeply unhinged philosophical topics,https://meme-cdn.example.com/internet_culture/0115.jpg,0,Digital Parasocial Ecosystems,0.7454670894486608
+4,When HR says the office is a family but forgets to pay overtime,https://meme-cdn.example.com/workplace_sarcasm/0004.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+18,Micromanager hovers while you type a simple database query,https://meme-cdn.example.com/workplace_sarcasm/0018.jpg,2,Technical & Systemic Burnout,0.8361996650907565
+39,When campus wifi dies during an online timed exam worth forty percent,https://meme-cdn.example.com/student_life/0039.jpg,6,Existential Academic Stress,0.6540730013919019
+73,When your partner asks what you want for dinner and you say anything,https://meme-cdn.example.com/relationship_humor/0073.jpg,7,Interpersonal Social Dynamics,1.0
+121,It works on my machine so it is technically someone else's problem now,https://meme-cdn.example.com/tech_programming/0121.jpg,2,Technical & Systemic Burnout,1.0
+7,When someone replies-all to a company-wide email by mistake,https://meme-cdn.example.com/workplace_sarcasm/0007.jpg,8,Technical & Systemic Burnout,1.0
+102,When a tweet from 2012 resurfaces and causes complete career destruction,https://meme-cdn.example.com/internet_culture/0102.jpg,0,Digital Parasocial Ecosystems,0.5547046030208392
+3,Monday morning and the coffee machine is broken again,https://meme-cdn.example.com/workplace_sarcasm/0003.jpg,2,Technical & Systemic Burnout,0.7462497242756009
+123,When you push to main on a friday afternoon and immediately regret everything,https://meme-cdn.example.com/tech_programming/0123.jpg,1,Semantic Cohort: Work & Life,0.6094224225078101
+55,Success is not final failure is not fatal it is the courage that counts,https://meme-cdn.example.com/motivational/0055.jpg,1,Semantic Cohort: Work & Life,0.9095546166299857
+51,Believe in yourself even when the whole world doubts your potential,https://meme-cdn.example.com/motivational/0051.jpg,1,Semantic Cohort: Work & Life,0.8945971218586736
+105,When main character energy meets the reply guys ready for the main event,https://meme-cdn.example.com/internet_culture/0105.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+47,Surviving on coffee and denial during finals week like every semester,https://meme-cdn.example.com/student_life/0047.jpg,1,Semantic Cohort: Work & Life,0.5571048277117447
+106,Logging off forever and returning fifteen minutes later refreshed and energized,https://meme-cdn.example.com/internet_culture/0106.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+62,Fall seven times stand up eight because resilience defines your character,https://meme-cdn.example.com/motivational/0062.jpg,1,Semantic Cohort: Work & Life,0.9095546166299857
+142,When you refactor for readability and introduce three brand new subtle bugs,https://meme-cdn.example.com/tech_programming/0142.jpg,3,Semantic Cohort: New & Problem,1.0
+80,Asking what is wrong and hearing nothing while everything is clearly wrong,https://meme-cdn.example.com/relationship_humor/0080.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+137,Copy pasting from stackoverflow and praying it works in your specific context,https://meme-cdn.example.com/tech_programming/0137.jpg,0,Digital Parasocial Ecosystems,0.4439263870747838
+92,When your partner steals all the blanket then denies it completely innocent,https://meme-cdn.example.com/relationship_humor/0092.jpg,7,Interpersonal Social Dynamics,0.8459156643772505
+42,When you budget perfectly and then textbooks cost three hundred dollars,https://meme-cdn.example.com/student_life/0042.jpg,6,Existential Academic Stress,0.6513241790955498
+59,Push yourself because nobody else is going to do it for you ever,https://meme-cdn.example.com/motivational/0059.jpg,1,Semantic Cohort: Work & Life,0.9773294656242071
+91,Long distance relationship be like sending voice notes for emotional support,https://meme-cdn.example.com/relationship_humor/0091.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+49,Every expert was once a beginner who refused to give up on their dream,https://meme-cdn.example.com/motivational/0049.jpg,1,Semantic Cohort: Work & Life,0.7118045951936004
+89,Texting your partner memes at work instead of doing any actual productivity,https://meme-cdn.example.com/relationship_humor/0089.jpg,9,Technical & Systemic Burnout,0.8484485788897536
+127,When the client says just make it pop and you question all your life choices,https://meme-cdn.example.com/tech_programming/0127.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+22,The office kitchen passive aggressive note about labeling your lunch,https://meme-cdn.example.com/workplace_sarcasm/0022.jpg,9,Technical & Systemic Burnout,1.0
+58,Winners never quit and quitters never find the joy of true victory,https://meme-cdn.example.com/motivational/0058.jpg,1,Semantic Cohort: Work & Life,0.9095546166299857
+76,When you say fine but your body language says something entirely different,https://meme-cdn.example.com/relationship_humor/0076.jpg,7,Interpersonal Social Dynamics,0.886103754460806
+33,Joining ten clubs in orientation week and attending exactly zero meetings,https://meme-cdn.example.com/student_life/0033.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+139,Estimating project time by doubling then adding two weeks as baseline safety,https://meme-cdn.example.com/tech_programming/0139.jpg,4,Technical & Systemic Burnout,1.0
+60,Dream big work hard stay focused and surround yourself with good people,https://meme-cdn.example.com/motivational/0060.jpg,1,Semantic Cohort: Work & Life,0.9825871463093008
+64,Hard work beats talent when talent does not work hard enough consistently,https://meme-cdn.example.com/motivational/0064.jpg,1,Semantic Cohort: Work & Life,1.0
+129,When the junior dev refactors everything and breaks things nobody knew existed,https://meme-cdn.example.com/tech_programming/0129.jpg,3,Semantic Cohort: New & Problem,0.7922018950017288
+38,Calculating the minimum grade needed to pass without doing the final,https://meme-cdn.example.com/student_life/0038.jpg,6,Existential Academic Stress,0.6088936433233256
+30,Checking your bank account after buying textbooks for every class,https://meme-cdn.example.com/student_life/0030.jpg,6,Existential Academic Stress,0.8680947428725048
+108,When the algorithm decides you need content about something totally random,https://meme-cdn.example.com/internet_culture/0108.jpg,0,Digital Parasocial Ecosystems,0.9921200543883648
+135,When you finally fix the bug and have no idea how or why it suddenly works,https://meme-cdn.example.com/tech_programming/0135.jpg,2,Technical & Systemic Burnout,0.9585793374320918
+2,That moment when you smile and nod during a pointless stand-up,https://meme-cdn.example.com/workplace_sarcasm/0002.jpg,7,Interpersonal Social Dynamics,1.0
+53,Your only competition is the person you were yesterday not others,https://meme-cdn.example.com/motivational/0053.jpg,1,Semantic Cohort: Work & Life,0.9256869472799802
+131,Ten tabs of documentation open and still not understanding the error message,https://meme-cdn.example.com/tech_programming/0131.jpg,2,Technical & Systemic Burnout,0.638854014772537
+104,The discourse is discourse-ing again on this extremely normal tuesday evening,https://meme-cdn.example.com/internet_culture/0104.jpg,0,Digital Parasocial Ecosystems,0.3907195576304285
+100,That one person who types a novel response to a simple yes or no question,https://meme-cdn.example.com/internet_culture/0100.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+117,When the community notes appear on something you confidently retweeted already,https://meme-cdn.example.com/internet_culture/0117.jpg,0,Digital Parasocial Ecosystems,0.8525098882537242
+88,When the whole argument was actually about feeling heard not the dishes,https://meme-cdn.example.com/relationship_humor/0088.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+75,Sending good morning text and watching the read receipt appear immediately,https://meme-cdn.example.com/relationship_humor/0075.jpg,8,Technical & Systemic Burnout,0.9406469806554169
+122,Debugging for six hours only to find a missing semicolon was the culprit,https://meme-cdn.example.com/tech_programming/0122.jpg,2,Technical & Systemic Burnout,0.9751497366420239
+144,When kubernetes fixes one problem and creates seventeen new ones to explore,https://meme-cdn.example.com/tech_programming/0144.jpg,3,Semantic Cohort: New & Problem,1.0
+21,Out of office reply that still gets seventeen follow-up pings,https://meme-cdn.example.com/workplace_sarcasm/0021.jpg,-1,Filtered Semantic Noise (Anomalies),0.0
+72,Rise up and attack the day with enthusiasm gratitude and relentless focus,https://meme-cdn.example.com/motivational/0072.jpg,1,Semantic Cohort: Work & Life,0.7970003223673232
+107,That feeling when your niche meme gets stolen by a big account immediately,https://meme-cdn.example.com/internet_culture/0107.jpg,0,Digital Parasocial Ecosystems,0.8537163408762418
+15,When your work-life balance is just work and more work apparently,https://meme-cdn.example.com/workplace_sarcasm/0015.jpg,1,Semantic Cohort: Work & Life,0.6871088336293141
+93,That comfortable silence that only works with exactly the right person nearby,https://meme-cdn.example.com/relationship_humor/0093.jpg,7,Interpersonal Social Dynamics,1.0
+103,Ratio incoming when someone says something confidently and completely wrong,https://meme-cdn.example.com/internet_culture/0103.jpg,-1,Filtered Semantic Noise (Anomalies),0.0

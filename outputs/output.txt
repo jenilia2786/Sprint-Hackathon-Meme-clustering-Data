@@ -1,0 +1,171 @@
+Cluster 01: General Context (writing, middle)
+
+Meme ID: 126 Reason: Contains contextual themes and vocabulary ('stressed, writing, love') aligning with General Context (writing, middle)
+Meme ID: 035 Reason: Contains contextual themes and vocabulary ('essay, middle, introduction') aligning with General Context (writing, middle)
+
+Cluster 02: Student & Academic Struggle
+
+Meme ID: 020 Reason: Contains contextual themes and vocabulary ('exactly, expands, project') aligning with Student & Academic Struggle
+Meme ID: 083 Reason: Contains contextual themes and vocabulary ('simultaneously, pizza, stare') aligning with Student & Academic Struggle
+Meme ID: 057 Reason: Contains contextual themes and vocabulary ('ahead, simply, today') aligning with Student & Academic Struggle
+Meme ID: 013 Reason: Contains contextual themes and vocabulary ('provided, details, zero') aligning with Student & Academic Struggle
+Meme ID: 066 Reason: Contains contextual themes and vocabulary ('inner, silence, critic') aligning with Student & Academic Struggle
+Meme ID: 067 Reason: Contains contextual themes and vocabulary ('amazing, today, jealous') aligning with Student & Academic Struggle
+Meme ID: 019 Reason: Contains contextual themes and vocabulary ('fun, mandatory, exercise') aligning with Student & Academic Struggle
+Meme ID: 052 Reason: Contains contextual themes and vocabulary ('small, stunning, time') aligning with Student & Academic Struggle
+Meme ID: 079 Reason: Contains contextual themes and vocabulary ('moment, accidentally, laugh') aligning with Student & Academic Struggle
+Meme ID: 101 Reason: Contains contextual themes and vocabulary ('doom, 3am, scrolling') aligning with Student & Academic Struggle
+Meme ID: 065 Reason: Contains contextual themes and vocabulary ('way, genuinely, work') aligning with Student & Academic Struggle
+Meme ID: 070 Reason: Contains contextual themes and vocabulary ('want, discipline, right') aligning with Student & Academic Struggle
+Meme ID: 074 Reason: Contains contextual themes and vocabulary ('argument, ago, hours') aligning with Student & Academic Struggle
+Meme ID: 012 Reason: Contains contextual themes and vocabulary ('feature, celebrates, asked') aligning with Student & Academic Struggle
+Meme ID: 114 Reason: Contains contextual themes and vocabulary ('drama, platforms, follows') aligning with Student & Academic Struggle
+Meme ID: 056 Reason: Contains contextual themes and vocabulary ('setbacks, turn, spectacular') aligning with Student & Academic Struggle
+Meme ID: 046 Reason: Contains contextual themes and vocabulary ('realizing, class, requires') aligning with Student & Academic Struggle
+Meme ID: 010 Reason: Contains contextual themes and vocabulary ('production, day, intern') aligning with Student & Academic Struggle
+Meme ID: 005 Reason: Contains contextual themes and vocabulary ('busy, look, walks') aligning with Student & Academic Struggle
+Meme ID: 027 Reason: Contains contextual themes and vocabulary ('professor, panic, zoned') aligning with Student & Academic Struggle
+Meme ID: 099 Reason: Contains contextual themes and vocabulary ('comment, section, post') aligning with Student & Academic Struggle
+Meme ID: 017 Reason: Contains contextual themes and vocabulary ('party, raise, pizza') aligning with Student & Academic Struggle
+Meme ID: 011 Reason: Contains contextual themes and vocabulary ('hustle, emails, culture') aligning with Student & Academic Struggle
+Meme ID: 094 Reason: Contains contextual themes and vocabulary ('arguing, picking, choice') aligning with Student & Academic Struggle
+Meme ID: 112 Reason: Contains contextual themes and vocabulary ('exactly, subtweeting, knows') aligning with Student & Academic Struggle
+Meme ID: 119 Reason: Contains contextual themes and vocabulary ('echo, chamber, feed') aligning with Student & Academic Struggle
+Meme ID: 128 Reason: Contains contextual themes and vocabulary ('hardest, problem, naming') aligning with Student & Academic Struggle
+Meme ID: 097 Reason: Contains contextual themes and vocabulary ('opinion, asked, unsolicited') aligning with Student & Academic Struggle
+Meme ID: 001 Reason: Contains contextual themes and vocabulary ('boss, email, meeting') aligning with Student & Academic Struggle
+Meme ID: 041 Reason: Contains contextual themes and vocabulary ('library, thirty, runs') aligning with Student & Academic Struggle
+Meme ID: 025 Reason: Contains contextual themes and vocabulary ('studied, exam, open') aligning with Student & Academic Struggle
+Meme ID: 026 Reason: Contains contextual themes and vocabulary ('energy, allnighter, instant') aligning with Student & Academic Struggle
+Meme ID: 024 Reason: Contains contextual themes and vocabulary ('allhands, takes, colleague') aligning with Student & Academic Struggle
+Meme ID: 068 Reason: Contains contextual themes and vocabulary ('completely, away, better') aligning with Student & Academic Struggle
+Meme ID: 016 Reason: Contains contextual themes and vocabulary ('zoom, mute, speaker') aligning with Student & Academic Struggle
+Meme ID: 040 Reason: Contains contextual themes and vocabulary ('missed, lecture, notes') aligning with Student & Academic Struggle
+Meme ID: 023 Reason: Contains contextual themes and vocabulary ('vision, numbers, deck') aligning with Student & Academic Struggle
+Meme ID: 069 Reason: Contains contextual themes and vocabulary ('foundation, start, stop') aligning with Student & Academic Struggle
+Meme ID: 141 Reason: Contains contextual themes and vocabulary ('reveals, problem, debugging') aligning with Student & Academic Struggle
+Meme ID: 048 Reason: Contains contextual themes and vocabulary ('credit, close, hours') aligning with Student & Academic Struggle
+Meme ID: 031 Reason: Contains contextual themes and vocabulary ('required, syllabus, entirely') aligning with Student & Academic Struggle
+Meme ID: 113 Reason: Contains contextual themes and vocabulary ('opinion, need, online') aligning with Student & Academic Struggle
+Meme ID: 077 Reason: Contains contextual themes and vocabulary ('thermostat, season, setting') aligning with Student & Academic Struggle
+Meme ID: 138 Reason: Contains contextual themes and vocabulary ('package, existential, merge') aligning with Student & Academic Struggle
+Meme ID: 082 Reason: Contains contextual themes and vocabulary ('trying, anniversary, zero') aligning with Student & Academic Struggle
+Meme ID: 143 Reason: Contains contextual themes and vocabulary ('technical, old, pension') aligning with Student & Academic Struggle
+Meme ID: 063 Reason: Contains contextual themes and vocabulary ('story, tell, want') aligning with Student & Academic Struggle
+Meme ID: 140 Reason: Contains contextual themes and vocabulary ('rate, prepared, investors') aligning with Student & Academic Struggle
+Meme ID: 136 Reason: Contains contextual themes and vocabulary ('reveals, git, monster') aligning with Student & Academic Struggle
+Meme ID: 006 Reason: Contains contextual themes and vocabulary ('changes, quarterly, salary') aligning with Student & Academic Struggle
+Meme ID: 050 Reason: Contains contextual themes and vocabulary ('reality, goals, hustle') aligning with Student & Academic Struggle
+Meme ID: 036 Reason: Contains contextual themes and vocabulary ('surprise, announced, class') aligning with Student & Academic Struggle
+Meme ID: 044 Reason: Contains contextual themes and vocabulary ('class, deeply, grade') aligning with Student & Academic Struggle
+Meme ID: 071 Reason: Contains contextual themes and vocabulary ('investment, make, invest') aligning with Student & Academic Struggle
+Meme ID: 090 Reason: Contains contextual themes and vocabulary ('finish, argue, word') aligning with Student & Academic Struggle
+Meme ID: 084 Reason: Contains contextual themes and vocabulary ('status, arguing, day') aligning with Student & Academic Struggle
+Meme ID: 124 Reason: Contains contextual themes and vocabulary ('computer, lecture, stack') aligning with Student & Academic Struggle
+Meme ID: 130 Reason: Contains contextual themes and vocabulary ('versus, production, quite') aligning with Student & Academic Struggle
+Meme ID: 009 Reason: Contains contextual themes and vocabulary ('synergy, buzzword, bingo') aligning with Student & Academic Struggle
+Meme ID: 014 Reason: Contains contextual themes and vocabulary ('slack, colleague, message') aligning with Student & Academic Struggle
+Meme ID: 109 Reason: Contains contextual themes and vocabulary ('know, exist, creator') aligning with Student & Academic Struggle
+Meme ID: 115 Reason: Contains contextual themes and vocabulary ('topics, posts, 2am') aligning with Student & Academic Struggle
+Meme ID: 004 Reason: Contains contextual themes and vocabulary ('pay, family, overtime') aligning with Student & Academic Struggle
+Meme ID: 018 Reason: Contains contextual themes and vocabulary ('hovers, simple, micromanager') aligning with Student & Academic Struggle
+Meme ID: 039 Reason: Contains contextual themes and vocabulary ('dies, timed, exam') aligning with Student & Academic Struggle
+Meme ID: 121 Reason: Contains contextual themes and vocabulary ('problem, machine, technically') aligning with Student & Academic Struggle
+Meme ID: 007 Reason: Contains contextual themes and vocabulary ('companywide, email, repliesall') aligning with Student & Academic Struggle
+Meme ID: 102 Reason: Contains contextual themes and vocabulary ('causes, tweet, career') aligning with Student & Academic Struggle
+Meme ID: 055 Reason: Contains contextual themes and vocabulary ('courage, counts, failure') aligning with Student & Academic Struggle
+Meme ID: 051 Reason: Contains contextual themes and vocabulary ('believe, world, potential') aligning with Student & Academic Struggle
+Meme ID: 105 Reason: Contains contextual themes and vocabulary ('main, reply, energy') aligning with Student & Academic Struggle
+Meme ID: 047 Reason: Contains contextual themes and vocabulary ('week, finals, surviving') aligning with Student & Academic Struggle
+Meme ID: 106 Reason: Contains contextual themes and vocabulary ('refreshed, forever, logging') aligning with Student & Academic Struggle
+Meme ID: 062 Reason: Contains contextual themes and vocabulary ('seven, stand, defines') aligning with Student & Academic Struggle
+Meme ID: 142 Reason: Contains contextual themes and vocabulary ('brand, new, bugs') aligning with Student & Academic Struggle
+Meme ID: 137 Reason: Contains contextual themes and vocabulary ('stackoverflow, pasting, context') aligning with Student & Academic Struggle
+Meme ID: 092 Reason: Contains contextual themes and vocabulary ('partner, blanket, denies') aligning with Student & Academic Struggle
+Meme ID: 042 Reason: Contains contextual themes and vocabulary ('perfectly, cost, budget') aligning with Student & Academic Struggle
+Meme ID: 059 Reason: Contains contextual themes and vocabulary ('push, going') aligning with Student & Academic Struggle
+Meme ID: 049 Reason: Contains contextual themes and vocabulary ('expert, beginner, dream') aligning with Student & Academic Struggle
+Meme ID: 089 Reason: Contains contextual themes and vocabulary ('memes, partner, doing') aligning with Student & Academic Struggle
+Meme ID: 127 Reason: Contains contextual themes and vocabulary ('question, client, says') aligning with Student & Academic Struggle
+Meme ID: 022 Reason: Contains contextual themes and vocabulary ('kitchen, lunch, office') aligning with Student & Academic Struggle
+Meme ID: 058 Reason: Contains contextual themes and vocabulary ('quit, joy, true') aligning with Student & Academic Struggle
+Meme ID: 033 Reason: Contains contextual themes and vocabulary ('attending, exactly, joining') aligning with Student & Academic Struggle
+Meme ID: 064 Reason: Contains contextual themes and vocabulary ('consistently, talent, beats') aligning with Student & Academic Struggle
+Meme ID: 129 Reason: Contains contextual themes and vocabulary ('existed, refactors, dev') aligning with Student & Academic Struggle
+Meme ID: 038 Reason: Contains contextual themes and vocabulary ('needed, doing, minimum') aligning with Student & Academic Struggle
+Meme ID: 030 Reason: Contains contextual themes and vocabulary ('buying, checking, account') aligning with Student & Academic Struggle
+Meme ID: 108 Reason: Contains contextual themes and vocabulary ('decides, algorithm, need') aligning with Student & Academic Struggle
+Meme ID: 135 Reason: Contains contextual themes and vocabulary ('suddenly, fix, finally') aligning with Student & Academic Struggle
+Meme ID: 002 Reason: Contains contextual themes and vocabulary ('smile, moment, nod') aligning with Student & Academic Struggle
+Meme ID: 053 Reason: Contains contextual themes and vocabulary ('competition, person, yesterday') aligning with Student & Academic Struggle
+Meme ID: 131 Reason: Contains contextual themes and vocabulary ('error, understanding, tabs') aligning with Student & Academic Struggle
+Meme ID: 104 Reason: Contains contextual themes and vocabulary ('evening, discourseing, extremely') aligning with Student & Academic Struggle
+Meme ID: 100 Reason: Contains contextual themes and vocabulary ('response, yes, simple') aligning with Student & Academic Struggle
+Meme ID: 088 Reason: Contains contextual themes and vocabulary ('dishes, actually, argument') aligning with Student & Academic Struggle
+Meme ID: 122 Reason: Contains contextual themes and vocabulary ('debugging, hours, missing') aligning with Student & Academic Struggle
+Meme ID: 144 Reason: Contains contextual themes and vocabulary ('fixes, problem, explore') aligning with Student & Academic Struggle
+Meme ID: 021 Reason: Contains contextual themes and vocabulary ('reply, followup, pings') aligning with Student & Academic Struggle
+Meme ID: 072 Reason: Contains contextual themes and vocabulary ('rise, focus, enthusiasm') aligning with Student & Academic Struggle
+Meme ID: 015 Reason: Contains contextual themes and vocabulary ('worklife, balance, work') aligning with Student & Academic Struggle
+Meme ID: 093 Reason: Contains contextual themes and vocabulary ('exactly, nearby, silence') aligning with Student & Academic Struggle
+
+Cluster 03: General Context (immediately, morning)
+
+Meme ID: 120 Reason: Contains contextual themes and vocabulary ('free, monday, audacity') aligning with General Context (immediately, morning)
+Meme ID: 111 Reason: Contains contextual themes and vocabulary ('screenshots, chaos, immediately') aligning with General Context (immediately, morning)
+Meme ID: 043 Reason: Contains contextual themes and vocabulary ('parents, blanket, netflix') aligning with General Context (immediately, morning)
+Meme ID: 061 Reason: Contains contextual themes and vocabulary ('determines, direction, morning') aligning with General Context (immediately, morning)
+Meme ID: 087 Reason: Contains contextual themes and vocabulary ('comfort, television, plans') aligning with General Context (immediately, morning)
+Meme ID: 096 Reason: Contains contextual themes and vocabulary ('person, morning, bedhead') aligning with General Context (immediately, morning)
+Meme ID: 034 Reason: Contains contextual themes and vocabulary ('rent, aid, immediately') aligning with General Context (immediately, morning)
+Meme ID: 086 Reason: Contains contextual themes and vocabulary ('party, let, look') aligning with General Context (immediately, morning)
+Meme ID: 003 Reason: Contains contextual themes and vocabulary ('broken, machine, monday') aligning with General Context (immediately, morning)
+Meme ID: 123 Reason: Contains contextual themes and vocabulary ('main, regret, push') aligning with General Context (immediately, morning)
+Meme ID: 091 Reason: Contains contextual themes and vocabulary ('support, sending, long') aligning with General Context (immediately, morning)
+Meme ID: 060 Reason: Contains contextual themes and vocabulary ('people, big, dream') aligning with General Context (immediately, morning)
+Meme ID: 117 Reason: Contains contextual themes and vocabulary ('community, confidently, retweeted') aligning with General Context (immediately, morning)
+Meme ID: 075 Reason: Contains contextual themes and vocabulary ('text, sending, immediately') aligning with General Context (immediately, morning)
+Meme ID: 107 Reason: Contains contextual themes and vocabulary ('big, niche, meme') aligning with General Context (immediately, morning)
+
+Cluster 04: General Context (wrong, remembers)
+
+Meme ID: 098 Reason: Contains contextual themes and vocabulary ('wrong, publicly, vague') aligning with General Context (wrong, remembers)
+Meme ID: 095 Reason: Contains contextual themes and vocabulary ('wrong, equally, obviously') aligning with General Context (wrong, remembers)
+Meme ID: 110 Reason: Contains contextual themes and vocabulary ('wrong, tweet, zero') aligning with General Context (wrong, remembers)
+Meme ID: 078 Reason: Contains contextual themes and vocabulary ('said, wrong, tiny') aligning with General Context (wrong, remembers)
+Meme ID: 080 Reason: Contains contextual themes and vocabulary ('wrong, clearly, asking') aligning with General Context (wrong, remembers)
+Meme ID: 103 Reason: Contains contextual themes and vocabulary ('wrong, ratio, incoming') aligning with General Context (wrong, remembers)
+
+Cluster 05: Relationship Humor & Dynamics
+
+Meme ID: 118 Reason: Contains contextual themes and vocabulary ('comments, posting, getting') aligning with Relationship Humor & Dynamics
+Meme ID: 133 Reason: Contains contextual themes and vocabulary ('code, say, touch') aligning with Relationship Humor & Dynamics
+Meme ID: 125 Reason: Contains contextual themes and vocabulary ('code, versus, silence') aligning with Relationship Humor & Dynamics
+Meme ID: 085 Reason: Contains contextual themes and vocabulary ('know, say, thirty') aligning with Relationship Humor & Dynamics
+Meme ID: 132 Reason: Contains contextual themes and vocabulary ('code, question, explanation') aligning with Relationship Humor & Dynamics
+Meme ID: 073 Reason: Contains contextual themes and vocabulary ('want, say, asks') aligning with Relationship Humor & Dynamics
+Meme ID: 076 Reason: Contains contextual themes and vocabulary ('say, fine, entirely') aligning with Relationship Humor & Dynamics
+
+Cluster 06: Student & Academic Struggle
+
+Meme ID: 134 Reason: Contains contextual themes and vocabulary ('feature, weeks, days') aligning with Student & Academic Struggle
+Meme ID: 028 Reason: Contains contextual themes and vocabulary ('submitting, assignment, midnight') aligning with Student & Academic Struggle
+Meme ID: 032 Reason: Contains contextual themes and vocabulary ('skipping, lecture, watch') aligning with Student & Academic Struggle
+Meme ID: 037 Reason: Contains contextual themes and vocabulary ('professor, early, submitted') aligning with Student & Academic Struggle
+Meme ID: 029 Reason: Contains contextual themes and vocabulary ('teammates, vanish, project') aligning with Student & Academic Struggle
+Meme ID: 116 Reason: Contains contextual themes and vocabulary ('someones, recording, chat') aligning with Student & Academic Struggle
+Meme ID: 045 Reason: Contains contextual themes and vocabulary ('silent, weeks, chat') aligning with Student & Academic Struggle
+Meme ID: 081 Reason: Contains contextual themes and vocabulary ('date, watch, night') aligning with Student & Academic Struggle
+Meme ID: 054 Reason: Contains contextual themes and vocabulary ('chase, miss, dreams') aligning with Student & Academic Struggle
+Meme ID: 008 Reason: Contains contextual themes and vocabulary ('tomorrow, realize, deadline') aligning with Student & Academic Struggle
+Meme ID: 139 Reason: Contains contextual themes and vocabulary ('weeks, baseline, time') aligning with Student & Academic Struggle
+
+Methodology:
+- Dataset was parsed and cleaned (punctuation removal, lowercase translation).
+- Employed TF-IDF Vectorization with custom domain stop-words and bi-gram ranges to prioritize contextual phrases over standalone words. *Pre-trained models strictly avoided* per competition rules.
+- Applied K-Means clustering (k=6) utilizing variance analysis via sparse TF-IDF matrices to group semantic intent securely.
+- Validation was performed by computing centroid topic matrices to assign contextual categorization.
+
+Pitch:
+- Future approach could implement Non-Negative Matrix Factorization (NMF) to allow fuzzy clustering, mapping memes to multiple themes (e.g., both 'Tech' and 'Workplace') as internet humor overlapping is naturally prevalent.
+- Implementing an algorithmic syntactic-tree parsing system to cluster entirely by grammar structures (e.g., separating 'Nobody: ...' format memes from 'Me when...' format memes) rather than strictly measuring vocabulary overlaps.
